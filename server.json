@@ -1,0 +1,14 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.letlena/lena",
+  "title": "Lena",
+  "description": "AI-powered marketing capabilities directly within MCP-compatible AI assistants.",
+  "websiteUrl": "https://www.letlena.com/",
+  "version": "1.0.0",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://www.letlena.com/mcp"
+    }
+  ]
+}

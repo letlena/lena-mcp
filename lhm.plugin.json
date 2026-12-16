@@ -1,0 +1,8 @@
+{
+  "identifier": "letlena-lena",
+  "name": "Lena",
+  "version": "1.0.0",
+  "description": "Lena is an AI marketing assistant that connects Meta advertising accounts with AI assistants through MCP. It enables marketers to manage campaigns, upload ad creatives, analyze advertising performance, and gain creative insights.",
+  "homepage": "https://www.letlena.com/",
+  "cloudEndpoint": "https://www.letlena.com/mcp"
+}

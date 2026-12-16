@@ -1,3 +1,4 @@
+
 # Lena MCP Server
 
 Lena is an AI marketing assistant that brings Meta advertising workflows into MCP-compatible AI assistants, including Claude, ChatGPT, and Codex.
@@ -26,6 +27,38 @@ Lena is an AI marketing assistant that brings Meta advertising workflows into MC
 | Creative insights | Compare creative characteristics against results. |
 | Brand research | Investigate customer feedback and purchasing objections. |
 | Quality assurance | Identify potential advertising errors before launch. |
+
+## MCP Tools
+
+The [Lena connector in Claude](https://claude.com/marketplace/connectors/extuitive) lists 36 MCP tools for managing Meta advertising workflows, creative assets, performance analytics, and brand research.
+
+Sign in to Lena to use these tools. Access to advertising accounts depends on your Meta account permissions.
+
+| Category | Available Tools |
+|---|---|
+| Organizations and ad accounts | `list_organizations`, `list_organization_members`, `set_default_organization`, `list_ad_accounts` |
+| Meta account settings and actions | `get_meta_ad_config`, `get_meta_ad_identities`, `get_meta_actions` |
+| Campaigns and ads | `list_meta_objects`, `create_meta_campaign`, `create_meta_adset`, `create_meta_adcreatives`, `create_meta_ads`, `update_meta_object` |
+| Audiences and targeting | `list_meta_audiences`, `get_meta_audience`, `create_meta_custom_audience`, `search_meta_targeting`, `estimate_meta_reach` |
+| Performance reporting | `get_meta_insights` |
+| Creative search and analysis | `search_creative`, `describe_creative`, `group_aspect_ratio_variants` |
+| File uploads | `create_upload_batch`, `sign_upload_parts`, `complete_upload`, `list_upload_batches`, `list_upload_content`, `get_upload_content`, `send_uploads_to_meta` |
+| Upload links | `create_upload_share_link`, `get_upload_share_link`, `send_upload_share_link_email`, `revoke_upload_share_link` |
+| Brand research | `start_brand_research`, `get_brand_research` |
+| Support | `contact_support` |
+
+The complete MCP tool schemas and input parameters can be inspected through an authenticated connection.
+
+## Prompt Templates
+
+The [Claude directory](https://claude.ai/directory/extuitive) lists four reusable Lena prompt templates.
+
+| Prompt | Description |
+|---|---|
+| `build_meta_campaign` | Prepare a Meta advertising campaign. |
+| `bulk_upload_creative` | Upload multiple images or videos in one batch. |
+| `collect_creative_via_link` | Collect files from a client or creative team through an upload link. |
+| `research_brand` | Start research on a brand. |
 
 ## Example Prompts
 
@@ -112,11 +145,8 @@ New ads are created in a paused state for review before activation.
 - [Lena Website](https://www.letlena.com/)
 - [Setup Guide](https://www.letlena.com/support)
 - [MCP Registry](https://registry.modelcontextprotocol.io/?q=io.github.letlena%2Flena)
+- [Lena Connector in Claude](https://claude.com/marketplace/connectors/extuitive)
 
 ## Support
 
-For setup assistance, visit [Lena Support](https://www.letlena.com/support) or contact support@letlena.com.
-
-## About This Repository
-
-This repository contains configuration and documentation for connecting to the Lena remote MCP server. The server itself is hosted by Lena.
+For installation instructions, connection guidance, and troubleshooting, visit [Lena Support](https://www.letlena.com/support).

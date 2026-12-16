@@ -2,7 +2,7 @@
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "io.github.letlena/lena",
   "title": "Lena",
-  "description": "AI-powered marketing capabilities directly within MCP-compatible AI assistants.",
+  "description": "AI marketing assistant for Meta Ads campaigns, creative uploads, performance analytics and research.",
   "websiteUrl": "https://www.letlena.com/",
   "version": "1.0.0",
   "remotes": [
